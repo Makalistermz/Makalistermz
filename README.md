@@ -49,4 +49,4 @@ Outros projetos: [Portfólio](https://github.com/Makalistermz/portifolio) · [Ca
 
 ## Contato
 
-Aberto a oportunidades de estágio e projetos na área de desenvolvimento web. O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/makalister-mutz-zager-183208313) ou por [e-mail](mailto:makalistermutzzager@gmail.com).
+Aberto a oportunidades e projetos na área de desenvolvimento web. O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/makalister-mutz-zager-183208313) ou por [e-mail](mailto:makalistermutzzager@gmail.com).
