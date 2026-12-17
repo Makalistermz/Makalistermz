@@ -26,6 +26,14 @@ Estudante de Engenharia de Software com foco em desenvolvimento web. Atuo princi
 
 ## Projetos selecionados
 
+### [Fala Pommer](https://github.com/Makalistermz/Fala-Pommer)
+Plataforma de comunicação: conversas privadas, grupos, comunidades e atendimento, com mensagens, áudios, arquivos, avaliações e painel administrativo. Web e Android
+`TypeScript` `React` `NestJS` `Prisma`
+
+### [Gestão de frotas](https://github.com/Makalistermz/GestaoDeFrotas)
+Sistema de gestão de frotas desenvolvido para centralizar o controle de veículos, manutenções, abastecimentos e rotas em um único lugar, reduzindo custos operacionais e aumentando a previsibilidade da operação.
+`TypeScript` `React` `NestJS` `Prisma`
+
 ### [Chat_bot](https://github.com/Makalistermz/Chat_bot)
 Chatbot para marketplace, desenvolvido em Node.js. Responde dúvidas dos clientes, informa preços de produtos e direciona para o suporte quando necessário.
 `Node.js` `JavaScript`
