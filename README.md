@@ -34,10 +34,6 @@ Chatbot para marketplace, desenvolvido em Node.js. Responde dúvidas dos cliente
 Sistema de abertura e gestão de chamados com geolocalização de pontos de rede.
 `PHP` `Adianti Framework`
 
-### [SecurityLogMonitor](https://github.com/Makalistermz/SecurityLogMonitor)
-Ferramenta para monitoramento de logs de segurança. *(Complemente com uma frase sobre o que ela detecta ou exibe.)*
-`JavaScript`
-
 Outros projetos: [Portfólio](https://github.com/Makalistermz/portifolio) · [Calculadora Web](https://github.com/Makalistermz/calculadora)
 
 ## Foco atual
